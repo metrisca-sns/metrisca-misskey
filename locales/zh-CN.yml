@@ -3501,4 +3501,4 @@ _qr:
   scanFile: "从设备扫描图像"
   raw: "文本"
   mfm: "MFM"
-loginWithKeycloak: Keycloakを使用してログインする
+loginWithKeycloak: 使用Keycloak登录
