@@ -3500,3 +3500,4 @@ _qr:
   scanFile: "Scan image from device"
   raw: "Text"
   mfm: "MFM"
+loginWithKeycloak: Login with Keycloak
