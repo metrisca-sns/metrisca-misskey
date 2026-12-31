@@ -326,7 +326,7 @@ export async function getAccountMenu(opts: {
 			}*/, {
 				text: "Keycloak",
 				action: () => {
-					window.open("/_keycloak/login?is_popup=true", '_blank', 'width=900,height=700');;
+					window.open("/_keycloak/login?is_popup=true", '_blank', 'width=900,height=700');
 				},
 			}],
 		}, {

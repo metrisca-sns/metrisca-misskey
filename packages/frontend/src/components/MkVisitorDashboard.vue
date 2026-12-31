@@ -23,7 +23,7 @@ SPDX-License-Identifier: AGPL-3.0-only
 				<MkInfo v-else-if="instance.federation === 'none'" warn>{{ i18n.ts.federationDisabled }}</MkInfo>
 			</div>
 			<div class="_gaps_s" :class="$style.mainActions">
-				<MkButton :class="$style.mainAction" full rounded gradate type="a" href="/_keycloak/login">{{ i18n.ts.loginWithKeycloak }}</MkButton>
+				<MkButton :class="$style.mainAction" full rounded gradate @click="signin_keycloak()">{{ i18n.ts.loginWithKeycloak }}</MkButton>
 				<MkButton :class="$style.mainAction" full rounded data-testid="signin" @click="signin()">{{ i18n.ts.login }}</MkButton>
 			</div>
 		</div>
@@ -80,6 +80,10 @@ async function signin() {
 	}, {
 		closed: () => dispose(),
 	});
+}
+
+async function signin_keycloak() {
+	window.open("/_keycloak/login?is_popup=true", '_blank', 'width=900,height=700');
 }
 
 async function signup() {
