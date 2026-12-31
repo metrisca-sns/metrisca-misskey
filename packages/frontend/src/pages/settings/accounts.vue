@@ -58,9 +58,12 @@ function addAccount(ev: PointerEvent) {
 	os.popupMenu([{
 		text: i18n.ts.existingAccount,
 		action: () => { addExistingAccount(); },
-	}, {
+	}/*, {
 		text: i18n.ts.createAccount,
 		action: () => { createAccount(); },
+	}*/, {
+		text: "Keycloak",
+		action: () => { window.open("/_keycloak/login?is_popup=true", '_blank', 'width=900,height=700'); },
 	}], ev.currentTarget ?? ev.target);
 }
 

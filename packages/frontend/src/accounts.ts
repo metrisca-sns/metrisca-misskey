@@ -314,7 +314,7 @@ export async function getAccountMenu(opts: {
 						}
 					});
 				},
-			}, {
+			}/*, {
 				text: i18n.ts.createAccount,
 				action: () => {
 					getAccountWithSignupDialog().then(res => {
@@ -322,6 +322,11 @@ export async function getAccountMenu(opts: {
 							switchAccount(host, res.id);
 						}
 					});
+				},
+			}*/, {
+				text: "Keycloak",
+				action: () => {
+					window.open("/_keycloak/login?is_popup=true", '_blank', 'width=900,height=700');;
 				},
 			}],
 		}, {

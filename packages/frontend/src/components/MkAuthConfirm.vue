@@ -199,7 +199,7 @@ function clickAddAccount(ev: PointerEvent) {
 				}
 			});
 		},
-	}, {
+	}/*, {
 		text: i18n.ts.createAccount,
 		action: () => {
 			getAccountWithSignupDialog().then(async (res) => {
@@ -212,6 +212,11 @@ function clickAddAccount(ev: PointerEvent) {
 				}
 			});
 		},
+	}*/, {
+		text: "Keycloak",
+		action: ()=>{
+			window.open("/_keycloak/login?is_popup=true", '_blank', 'width=900,height=700');
+		}
 	}], ev.currentTarget ?? ev.target);
 }
 
