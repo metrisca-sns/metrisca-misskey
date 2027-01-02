@@ -24,6 +24,10 @@ SPDX-License-Identifier: AGPL-3.0-only
 			</div>
 			<div class="_gaps_s" :class="$style.mainActions">
 				<MkButton :class="$style.mainAction" full rounded gradate @click="signin_keycloak()">{{ i18n.ts.loginWithKeycloak }}</MkButton>
+				<MkButton :class="$style.mainAction" full rounded @click="signin_keycloak('github')">{{ i18n.ts.loginWithGithub }}</MkButton>
+				<MkButton :class="$style.mainAction" full rounded @click="signin_keycloak('yhchat')">{{ i18n.ts.loginWithYunhu }}</MkButton>
+				<MkButton :class="$style.mainAction" full rounded @click="signin_keycloak('millions')">{{ i18n.ts.loginWithMillions }}</MkButton>
+				<MkButton :class="$style.mainAction" full rounded @click="signin_keycloak('codeberg')">{{ i18n.ts.loginWithCodeberg }}</MkButton>
 				<MkButton :class="$style.mainAction" full rounded data-testid="signin" @click="signin()">{{ i18n.ts.login }}</MkButton>
 			</div>
 		</div>
@@ -82,8 +86,12 @@ async function signin() {
 	});
 }
 
-async function signin_keycloak() {
-	window.open("/_keycloak/login?is_popup=true", '_blank', 'width=900,height=700');
+async function signin_keycloak(idp: string | null = null) {
+	let url = "/_keycloak/login?is_popup=true";
+	if(idp != null){
+		url = url + `&kc_idp_hint=${encodeURIComponent(idp)}`;
+	}
+	window.open(url, '_blank', 'width=900,height=700');
 }
 
 async function signup() {

@@ -3502,3 +3502,7 @@ _qr:
   raw: "文字"
   mfm: "MFM"
 loginWithKeycloak: 使用Keycloak登入
+loginWithGithub: 使用Github登入
+loginWithYunhu: 使用云湖登入
+loginWithMillions: 使用千万桥登入
+loginWithCodeberg: 使用Codeberg登入

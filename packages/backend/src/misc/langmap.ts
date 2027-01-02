@@ -657,13 +657,13 @@ export const langmap = {
 		nativeName: '中文（中国大陆）',
 	},
 	'zh-HK': {
-		nativeName: '中文（香港）',
+		nativeName: '中文（中國香港）',
 	},
 	'zh-SG': {
 		nativeName: '中文（新加坡）',
 	},
 	'zh-TW': {
-		nativeName: '中文（台灣）',
+		nativeName: '中文（中國台灣）',
 	},
 	'zu-ZA': {
 		nativeName: 'isiZulu',

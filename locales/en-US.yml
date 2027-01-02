@@ -3501,3 +3501,7 @@ _qr:
   raw: "Text"
   mfm: "MFM"
 loginWithKeycloak: Login with Keycloak
+loginWithGithub: Login with Github
+loginWithYunhu: Login with YunhuChat
+loginWithMillions: Login with Bridge18 Millions
+loginWithCodeberg: Login with Codeberg

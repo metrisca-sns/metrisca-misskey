@@ -3616,3 +3616,7 @@ _qr:
   raw: "テキスト"
   mfm: "MFM"
 loginWithKeycloak: Keycloakを使用してログイン
+loginWithGithub: Githubを使用してログイン
+loginWithYunhu: 云湖を使用してログイン
+loginWithMillions: 千万桥を使用してログイン
+loginWithCodeberg: Codebergを使用してログイン
