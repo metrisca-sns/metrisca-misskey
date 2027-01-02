@@ -3501,7 +3501,7 @@ _qr:
   scanFile: "从设备扫描图像"
   raw: "文本"
   mfm: "MFM"
-loginWithKeycloak: 使用Keycloak登录
+loginWithKeycloak: 使用Arisnet ID登录
 loginWithGithub: 使用Github登录
 loginWithYunhu: 使用云湖登录
 loginWithMillions: 使用千万桥登录

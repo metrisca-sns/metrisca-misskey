@@ -3615,7 +3615,7 @@ _qr:
   scanFile: "端末の画像をスキャン"
   raw: "テキスト"
   mfm: "MFM"
-loginWithKeycloak: Keycloakを使用してログイン
+loginWithKeycloak: Arisnet IDを使用してログイン
 loginWithGithub: Githubを使用してログイン
 loginWithYunhu: 云湖を使用してログイン
 loginWithMillions: 千万桥を使用してログイン

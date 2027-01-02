@@ -3500,7 +3500,7 @@ _qr:
   scanFile: "Scan image from device"
   raw: "Text"
   mfm: "MFM"
-loginWithKeycloak: Login with Keycloak
+loginWithKeycloak: Login with Arisnet ID
 loginWithGithub: Login with Github
 loginWithYunhu: Login with YunhuChat
 loginWithMillions: Login with Bridge18 Millions

@@ -3501,8 +3501,8 @@ _qr:
   scanFile: "掃描在裝置上的影像"
   raw: "文字"
   mfm: "MFM"
-loginWithKeycloak: 使用Keycloak登入
+loginWithKeycloak: 使用Arisnet ID登入
 loginWithGithub: 使用Github登入
-loginWithYunhu: 使用云湖登入
-loginWithMillions: 使用千万桥登入
+loginWithYunhu: 使用雲湖IM登入
+loginWithMillions: 使用千萬橋IM登入
 loginWithCodeberg: 使用Codeberg登入
